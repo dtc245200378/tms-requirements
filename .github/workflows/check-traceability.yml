@@ -1,0 +1,24 @@
+name: Check Traceability
+
+on:
+  schedule:
+    - cron: '0 9 * * 1' # 9h sang thu Hai hang tuan (UTC)
+  workflow_dispatch: # Cho phep chay thu cong
+
+permissions:
+  issues: read
+  contents: read
+
+jobs:
+  check-gaps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find orphan UC
+        run: |
+          echo "=== UC khong lien ket FEAT ==="
+          gh issue list --label "use-case" \
+            --json number,title,body \
+            --jq '.[] | select(.body | test("FEAT ID:") | not) | "UC #\(.number): \(.title)"'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
