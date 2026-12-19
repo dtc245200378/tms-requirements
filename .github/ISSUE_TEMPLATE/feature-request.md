@@ -1,4 +1,4 @@
-**---
+---
 name: Feature Request (FEAT)
 about: Đề xuất một tính năng sản phẩm mới
 title: '[FEAT] '
@@ -25,4 +25,3 @@ assignees: ''
 
 ## Phụ thuộc (Dependencies)
 <!-- FEAT này phụ thuộc vào FEAT nào khác? -->
-**
