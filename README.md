@@ -30,6 +30,7 @@
 - Mỗi PR (Pull Request) phải mention ít nhất 1 issue.
 
 ### Liên kết nhanh
-- [Repository](https://github.com/dtc245200378/tms-requirements)
-- [Issues](https://github.com/dtc245200378/tms-requirements/issues)
-- [Projects](https://github.com/dtc245200378/tms-requirements/projects)
+- [Kanban Board (TMS — Requirement Tracker)](https://github.com/users/dtc245200378/projects/1)
+- [Issue Templates](https://github.com/dtc245200378/tms-requirements/issues/new/choose)
+- [Traceability Matrix (Wiki)](https://github.com/dtc245200378/tms-requirements/wiki/Traceability)
+- [Milestones](https://github.com/dtc245200378/tms-requirements/milestones)
